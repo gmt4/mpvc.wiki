@@ -1,5 +1,10 @@
 The mpvc Log Book
 
+## On playing urls, Wed 30 Mar 2022
+
+What has got me started on using `mpvc` is being able to play urls. This is the cause that got caused me to start
+what you are reading now (this repo at https://github.com/gmt4/mpvc/)
+
 ## On load/save functionality, Fri 18 Nov 2022
 
 A thing that I'd like to be able to do is to perform `mpvc load/save` of the playlist, and, be able of manipulating the playlist using standard Unix commands eg. `grep`. The easiest way that comes to mind, is something a la: `mpvc save | grep -v artist | mpvc load`. This enables to filter out an artist, and drop all the songs by this artist.
