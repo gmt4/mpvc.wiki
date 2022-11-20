@@ -2,8 +2,7 @@ The mpvc Log Book
 
 ## On playing urls, Wed 30 Mar 2022
 
-What has got me started on using `mpvc` is being able to play urls. This is the cause that got caused me to start
-what you are reading now (this repo at https://github.com/gmt4/mpvc/)
+What got me started on using `mpvc` is being able to play urls. This is the cause to start writing what you are reading now (this repo at https://github.com/gmt4/mpvc/)
 
 ## On load/save functionality, Fri 18 Nov 2022
 
@@ -11,5 +10,5 @@ A thing that I'd like to be able to do is to perform `mpvc load/save` of the pla
 
 ## On persistent mpv startup, Sun 20 Nov 2022
 
-One particular feature that where improvement could be done `mpvc -a audio.opus` is finishes playing `audio.opus`, `mpv ` terminates, and, the current playlist is lost. This happens as `mpv` is started with `--idle=once`. A workaround for this is to start, `mpv` separately. For my use of mpvc I think `mpvc` should start `mpv` separately and keep it running once playing finishes
+One particular feature where improvement could be done `mpvc -a audio.opus` is finishes playing `audio.opus`, `mpv ` terminates, and, the current playlist is lost. This happens as `mpv` is started with `--idle=once`. A workaround for this is to start, `mpv` separately. For my use of mpvc I think `mpvc` should start `mpv` separately and keep it running once playing finishes
 
