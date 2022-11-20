@@ -1,4 +1,4 @@
-# mpvc Log Book
+The mpvc Log Book
 
 ## On persistent mpv startup, Sun 20 Nov 2022
 
