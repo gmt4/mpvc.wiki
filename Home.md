@@ -1,5 +1,3 @@
-Welcome to the mpvc wiki!
-
-So far the following pages are in the wiki
+Welcome to the mpvc wiki!, so far the following entries have been written:
 
 - [[Log Book]], the mpvc log book
