@@ -1,6 +1,6 @@
 [@gmt4](https://github.com/gmt4/mpvc) mpvc Log Book
 
-## On playing urls, Wed 30 Mar 2022
+## On playing URLs, Wed 30 Mar 2022
 
 What got me started on using `mpvc` is being able to play urls. This is the cause to start writing what you are reading now (this repo at https://github.com/gmt4/mpvc/)
 
