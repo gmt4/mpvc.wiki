@@ -1,3 +1,3 @@
-Welcome to the mpvc wiki!, so far the following entries have been written:
+Welcome to the mpvc wiki, so far it contains:
 
-- [[Log Book]], [@gmt4](https://github.com/gmt4/mpvc) mpvc log book
+- [[Log Book]], [@gmt4 mpvc](https://github.com/gmt4/mpvc) log book
