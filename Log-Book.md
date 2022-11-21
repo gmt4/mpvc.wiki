@@ -4,7 +4,7 @@
 
 What got me started on using `mpvc` is being able to play urls. This is the cause to start writing what you are reading now (this repo at https://github.com/gmt4/mpvc/)
 
-## On securing mpv socket location, Fri 18 Nov 2022
+## On securing mpv socket location, Mon 14 Nov 2022
 
 One thing that bothers me when using `mpvc`, is that most programs performing ipc on `mpv` socket, just leave the socket at `/tmp/mpvsocket`. A better default location for the mpv socket is `$HOME/.config/mpvc/mpvsocket`
 
