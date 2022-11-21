@@ -4,6 +4,10 @@
 
 What got me started on using `mpvc` is being able to play urls. This is the cause to start writing what you are reading now (this repo at https://github.com/gmt4/mpvc/)
 
+## On securing mpv socket location, Fri 18 Nov 2022
+
+One thing that bothers me when using `mpvc`, is that most programs performing ipc on `mpv` socket, just leave the socket at `/tmp/mpvsocket`. A better default location for the mpv socket is `$HOME/.config/mpvc/mpvsocket`
+
 ## On load/save functionality, Fri 18 Nov 2022
 
 A thing that I'd like to be able to do is to perform `mpvc load/save` of the playlist, and, be able of manipulating the playlist using standard Unix commands eg. `grep`. The easiest way that comes to mind, is something a la: `mpvc save | grep -v artist | mpvc load`. This enables to filter out an artist, and drop all the songs by this artist.
