@@ -16,7 +16,7 @@ A thing that I'd like to be able to do is to perform `mpvc load/save` of the pla
 
 One particular feature where improvement could be done `mpvc -a audio.opus` is finishes playing `audio.opus`, `mpv ` terminates, and, the current playlist is lost. This happens as `mpv` is started with `--idle=once`. A workaround for this is to start, `mpv` separately. For my use of mpvc I think `mpvc` should start `mpv` separately and keep it running once playing finishes
 
-### On a minimal mpvc TUI, Sun 20 Nov 2022 &check;
+### On a minimal mpvc TUI, Sat 03 Dec 2022 &check;
 
-One thing I keep doing a lot, is typing `mpvc status` and `mpvc -i`, to check the mpv playlist and status. To this end I've quickly hacked a minimal TUI [mpvc-tui](https://github.com/gmt4/mpvc/blob/master/mpvc-tui), that continuously shows the mpvc playlist & status. In addition, while in `mpvc-tui` you can control+c, to get a mpvc prompt to run quick `mpvc` commands, like: `prev, next, pause, toggle, seek, volume, etc`.
+One thing I keep doing a lot, is typing `mpvc status` and `mpvc -i`, to check the mpv playlist and status. To this end I've quickly hacked a minimal TUI https://github.com/gmt4/mpvc/blob/master/mpvc-tui, that continuously shows the mpvc playlist & status. In addition, while in `mpvc-tui` you can control+c, to get a mpvc prompt to run quick `mpvc` commands, like: `prev, next, pause, toggle, seek, volume, etc`.
 
