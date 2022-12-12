@@ -19,6 +19,6 @@ mpvc/mpvc-tui
 
 Any questions left after reading above linked manual pages? Then find or contribute answers to your favorite Frequently Asked Questions in our [[FAQ]].
 
-## The mpvc Log Book
+## mpvc Log Book
 
 - [[Log Book]], [@gmt4 mpvc](https://github.com/gmt4/mpvc) log book
