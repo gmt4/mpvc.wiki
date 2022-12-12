@@ -7,8 +7,8 @@ Welcome to the mpvc wiki
 
 ~~~
 git clone https://github.com/gmt4/mpvc/
-./mpvc/mpvc add /path/to/your/*.mp3
-./mpvc/mpvc-tui
+mpvc/mpvc add /path/to/your/*.mp3
+mpvc/mpvc-tui
 ~~~
 
 ## Manual Pages
