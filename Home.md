@@ -13,7 +13,7 @@ mpvc/mpvc-tui
 
 ## Manual Pages
 
-* [mpvc(1)](http://linux.die.net/man/1/mpc)
+* [mpc(1)](http://linux.die.net/man/1/mpc)
 
 ## Frequently Asked Questions
 
