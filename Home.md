@@ -13,7 +13,11 @@ mpvc/mpvc-tui
 
 ## Manual Pages
 
-* [mpc(1)](http://linux.die.net/man/1/mpc)
+* [mpc(1)](https://linux.die.net/man/1/mpc)
+
+## mpvc Logbook
+
+* [gmt4 mpvc logbook](https://gmt4.github.io/mpvc/)
 
 ## Frequently Asked Questions
 
