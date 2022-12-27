@@ -17,7 +17,9 @@ mpvc/mpvc-tui
 
 ## mpvc Logbook
 
-* [gmt4 mpvc logbook](https://gmt4.github.io/mpvc/)
+The logbook is a companion of mpvc/tui that documents mpvc usage
+
+* [https://gmt4.github.io/mpvc/](https://gmt4.github.io/mpvc/)
 
 ## Frequently Asked Questions
 
