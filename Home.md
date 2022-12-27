@@ -17,7 +17,7 @@ The mpc man page cover most of the functionality that mpc & mpvc have in common.
 
 * [mpc(1): https://linux.die.net/man/1/mpc](https://linux.die.net/man/1/mpc)
 
-For the latest functionality of mpvc/tui your best aim is the [logbook](#mpvc-logbook-mpvc-logbook) below.
+For the latest functionality of mpvc/tui your best aim is the [logbook](#logbook) below.
 
 ## Logbook
 
