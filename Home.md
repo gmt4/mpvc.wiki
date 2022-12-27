@@ -14,11 +14,12 @@ mpvc/mpvc-tui
 ## Manual Pages
 
 The mpc man page cover most of the functionality that mpc & mpvc have in common.
-For new functionality that has been developed in mpvc/tui your best aim is the [logbook](#mpvc-logbook) below.
 
-* [mpc(1)](https://linux.die.net/man/1/mpc)
+* [mpc(1): https://linux.die.net/man/1/mpc](https://linux.die.net/man/1/mpc)
 
-## mpvc Logbook {mpvc-logbook}
+For the latest functionality of mpvc/tui your best aim is the [logbook](#mpvc-logbook-mpvc-logbook) below.
+
+## mpvc Logbook
 
 The logbook is a companion of mpvc/tui that documents mpvc usage
 
