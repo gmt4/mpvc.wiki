@@ -19,9 +19,9 @@ The mpc man page cover most of the functionality that mpc & mpvc have in common.
 
 For the latest functionality of mpvc/tui your best aim is the [logbook](#mpvc-logbook-mpvc-logbook) below.
 
-## The mpvc Logbook
+## Logbook
 
-The logbook is a companion of mpvc/tui that documents mpvc usage
+The logbook (blog) is a companion of mpvc/tui that documents mpvc usage
 
 * [https://gmt4.github.io/mpvc/](https://gmt4.github.io/mpvc/)
 
