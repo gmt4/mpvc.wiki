@@ -19,7 +19,7 @@ The mpc man page cover most of the functionality that mpc & mpvc have in common.
 
 For the latest functionality of mpvc/tui your best aim is the [logbook](#mpvc-logbook-mpvc-logbook) below.
 
-## mpvc Logbook
+## The mpvc Logbook
 
 The logbook is a companion of mpvc/tui that documents mpvc usage
 
