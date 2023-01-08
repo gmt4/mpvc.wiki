@@ -28,3 +28,8 @@ The logbook (blog) is a companion of mpvc/tui that documents mpvc usage
 ## Frequently Asked Questions
 
 Any questions left after reading above linked manual pages? Then find or contribute answers to your favorite Frequently Asked Questions in our [[FAQ]].
+
+## Related
+
+* [ytmp](https://github.com/ifeelalright1970/ytmp)
+* [mpv-sockets](https://github.com/seanbreckenridge/mpv-sockets)
