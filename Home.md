@@ -2,7 +2,7 @@
 # Wiki
 
 Welcome to the mpvc wiki
-this fork
+
 ## Manual Pages
 
 The mpc man page covers most of the functionality that mpc & mpvc have in common.
