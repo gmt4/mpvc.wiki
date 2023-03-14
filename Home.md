@@ -21,11 +21,11 @@ The logbook (blog) is a companion of mpvc/tui that documents mpvc usage
 
 * [https://gmt4.github.io/mpvc/](https://gmt4.github.io/mpvc/)
 
-## Screencast
+## Screencasts
 
-Have a look at the to watch screencasts of mpvc in action:
+Have a look at the screencasts to watch mpvc in action:
 
-* [https://gmt4.github.io/mpvc/casts](https://gmt4.github.io/mpvc/casts)
+* [https://gmt4.github.io/mpvc/casts/](https://gmt4.github.io/mpvc/casts/)
 
 ## Frequently Asked Questions
 
