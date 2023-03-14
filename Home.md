@@ -13,11 +13,11 @@ For the mpv(1) command read the mpv reference manual at:
 
 * [https://mpv.io/manual/stable/](https://mpv.io/manual/stable/)
 
-For the specific functionality of this mpvc fork (gmt4) your best aim is the [logbook](#logbook) below.
+For functionality specific of the gmt4 fork your best aim is the [logbook](#logbook) below.
 
 ## Logbook
 
-The logbook (blog) is a companion of mpvc/tui that documents mpvc usage
+The logbook (blog) is a companion of mpvc/tui that covers mpvc usage:
 
 * [https://gmt4.github.io/mpvc/](https://gmt4.github.io/mpvc/)
 
