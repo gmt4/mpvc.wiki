@@ -15,7 +15,7 @@ Check [mpv-mpris](https://github.com/hoyon/mpv-mpris) instruction, below is a qu
 
 ```
 mkdir -p ~/.config/mpv/scripts
-curl -o ~/.config/mpv/scripts/mpris.so https://github.com/hoyon/mpv-mpris/releases/download/1.0/mpris.so
+curl -fsSL -o ~/.config/mpv/scripts/mpris.so https://github.com/hoyon/mpv-mpris/releases/download/1.0/mpris.so
 ```
 
 Then, once mpv speaks MPRIS, if your WM does not speak MPRIS, get [playerctl](https://github.com/altdesktop/playerctl).
