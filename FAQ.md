@@ -8,3 +8,14 @@ Your best aim for using mpvc under Windows is to follow mpv documentation: [http
 - Second, step should be getting mpvc.
 - Third, should be getting a socat (see [socat.ps1](https://github.com/gmt4/mpvc/blob/master/extras/win32/socat.ps1)) replacement command under windows to perform read/write on the `MPVC_SOCKET` named pipe used by mpv/mpvc.
 - Last, AFAIK nobody has got to this point, so if somebody gets mpvc working on windows, report back, and update this. 
+
+#### MPRIS support ?
+
+Check [mpv-mpris](https://github.com/hoyon/mpv-mpris) instruction, below is a quick setup:
+
+```
+mkdir -p ~/.config/mpv/scripts
+curl -o ~/.config/mpv/scripts/mpris.so https://github.com/hoyon/mpv-mpris/releases/download/1.0/mpris.so
+```
+
+Then, once mpv speaks MPRIS, if your WM does not speak MPRIS, get [playerctl](https://github.com/altdesktop/playerctl).
