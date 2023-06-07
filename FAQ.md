@@ -11,7 +11,7 @@ Your best aim for using mpvc under Windows is to follow mpv documentation: [http
 
 #### MPRIS support ?
 
-Check [mpv-mpris](https://github.com/hoyon/mpv-mpris) instruction, below is a quick setup:
+Check [mpv-mpris](https://github.com/hoyon/mpv-mpris) docs/setup, below is a quick setup:
 
 ```
 mkdir -p ~/.config/mpv/scripts
