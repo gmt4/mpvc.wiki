@@ -11,11 +11,12 @@ Your best aim for using mpvc under Windows is to follow mpv documentation: [http
 
 #### MPRIS support ?
 
-Check [mpv-mpris](https://github.com/hoyon/mpv-mpris) docs/setup, below is a quick setup:
+* Check [mpv-mpris](https://github.com/hoyon/mpv-mpris) docs/setup, below is a quick setup:
 
 ```
 mkdir -p ~/.config/mpv/scripts
 curl -fsSL -o ~/.config/mpv/scripts/mpris.so https://github.com/hoyon/mpv-mpris/releases/download/1.0/mpris.so
 ```
 
-Then, once mpv speaks MPRIS, if your WM does not speak MPRIS, get [playerctl](https://github.com/altdesktop/playerctl).
+* Then, start a new instance of mpv player that loads `mpris.so`.
+* Check that mpv speaks MPRIS by running `mpvc-mpris status`, or get [playerctl](https://github.com/altdesktop/playerctl).
