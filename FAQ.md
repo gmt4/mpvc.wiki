@@ -6,7 +6,7 @@ The current focus is on UNIX/Linux OSes, yet mpvc support on Mac is easy thanks 
 
     brew install socat fzf rlwrap jq gnu-sed yt-dlp # mpv
 
-**Note of advice**. When installing mpvc on Mac remember that macOS ships with different commands from the standard ones found in GNU/Linux. Since mpvc is targeted at GNU/Linux, mpvc requires GNU command, however, macOS defaults to BSD versions, like, ksh(1), sed(1), awk(1) etc. So, for now, be sure that mpvc picks the GNU versions of the commands installed by brew (easy to do by giving them preference on PATH).
+**Note of advice**. When installing mpvc on Mac remember that macOS ships with different commands from the standard ones found in GNU/Linux. Since mpvc is targeted at GNU/Linux, mpvc expects its GNU command versions, however, macOS defaults to BSD versions, like, ksh(1), sed(1), awk(1) etc. So, for now, be sure that mpvc picks the GNU versions of the commands installed by brew (easy to do by giving them preference on PATH).
  
 #### Windows support?
 
