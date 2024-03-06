@@ -20,3 +20,7 @@ Your best aim for using mpvc under Windows is to follow mpv documentation: [http
 #### MPRIS support?
 
 * Check the [logbook](https://gmt4.github.io/mpvc/logbook.html#logbook-20240214) for howto setup.
+
+#### Screenshots
+
+![mpvc-fzf on macOS](https://raw.githubusercontent.com/gmt4/mpvc/master/docs/assets/mpvc-fzf-mac.jpg)]
