@@ -29,7 +29,8 @@ Have a look at the screencasts to watch mpvc in action:
 
 ## Frequently Asked Questions
 
-Any questions left after reading above linked manual pages? Then find or contribute answers to your favorite Frequently Asked Questions in our [[FAQ]].
+Read the [[FAQ]] for any questions left after reading above linked manual pages.
+Find or contribute answers to your favorite Frequently Asked Questions.
 
 ## Related
 
