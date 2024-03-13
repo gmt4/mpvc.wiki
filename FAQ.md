@@ -23,4 +23,4 @@ Your best aim for using mpvc under Windows is to follow mpv documentation: [http
 
 #### Screenshots
 
-![mpvc-fzf on macOS](https://raw.githubusercontent.com/gmt4/mpvc/master/docs/assets/mpvc-fzf-mac.jpg)]
+![mpvc-fzf on macOS](https://raw.githubusercontent.com/gmt4/mpvc/master/docs/assets/mpvc-fzf-mac.jpg)
