@@ -34,8 +34,10 @@ Find or contribute answers to your favorite Frequently Asked Questions.
 
 ## Related
 
+* [fzf](https://github.com/junegunn/fzf)
 * [yark](https://github.com/Owez/yark)
 * [mpv-sockets](https://github.com/seanbreckenridge/mpv-sockets)
+* [ytfzf](https://github.com/pystardust/ytfzf)
 * [ytmp](https://github.com/ifeelalright1970/ytmp)
-* [mpvc ❤️ fzf](https://github.com/junegunn/fzf)
+
 
