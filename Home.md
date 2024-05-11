@@ -38,6 +38,7 @@ Find or contribute answers to your favorite Frequently Asked Questions.
 * [yark](https://github.com/Owez/yark)
 * [mpv-sockets](https://github.com/seanbreckenridge/mpv-sockets)
 * [ytfzf](https://github.com/pystardust/ytfzf)
+* [ytmdl](https://github.com/deepjyoti30/ytmdl)
 * [ytmp](https://github.com/ifeelalright1970/ytmp)
 
 
