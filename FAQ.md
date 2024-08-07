@@ -1,13 +1,22 @@
 Contribute answers in a `Q: A:` format to your favorite Frequently Asked Questions.
 
+#### BSD support?
+
+The current focus is on GNU/Linux OSes, however as BSD is a UNIX system support is easy thanks to [pkg(1)](https://man.freebsd.org/cgi/man.cgi?pkg):
+
+
+    pkg install -y mpv gawk curl socat fzf rlwrap jq libnotify gsed
+
+⚠️ *Note*. When installing mpvc on BSD remember that BSD ships with different commands from the standard ones found in GNU/Linux. Since mpvc is targeted at GNU/Linux, mpvc expects its GNU command versions, instead of the BSD versions, like, ksh(1), sed(1), awk(1) etc. So, for now, be sure that mpvc picks the GNU versions of the commands (easy to do by giving them preference on PATH).
+
 #### Mac support?
 
-The current focus is on UNIX/Linux OSes, yet mpvc support on Mac is easy thanks to brew:
+The current focus is on GNU/Linux OSes, yet mpvc support on Mac is easy thanks to [brew](https://brew.sh/):
 
     brew install socat fzf rlwrap jq gawk gnu-sed yt-dlp # mpv
 
-**Note of advice**. When installing mpvc on Mac remember that macOS ships with different commands from the standard ones found in GNU/Linux. Since mpvc is targeted at GNU/Linux, mpvc expects its GNU command versions, however, macOS defaults to BSD versions, like, ksh(1), sed(1), awk(1) etc. So, for now, be sure that mpvc picks the GNU versions of the commands installed by brew (easy to do by giving them preference on PATH).
- 
+⚠️ *Note*. When installing mpvc on Mac remember that macOS ships the BSD versions of sed, awk, etc that differ from the GNU/Linux ones, therefore be sure to read [BSD support](#bsd-support)
+
 #### Windows support?
 
 The current focus is on UNIX/Linux OSes, supporting Windows is out of scope ATM.
