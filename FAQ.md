@@ -7,7 +7,7 @@ The current focus is on GNU/Linux OSes, however as BSD is a UNIX system support 
 
     pkg install -y mpv curl socat fzf rlwrap jq libnotify # gawk gsed
 
-⚠️ *Note*. When installing mpvc on BSD remember that BSD ships with different commands from the standard ones found in GNU/Linux. Since mpvc is targeted at GNU/Linux, mpvc expects its GNU command versions, instead of the BSD versions, like, ksh(1), sed(1), awk(1) etc. So, for now, be sure that mpvc picks the GNU versions of the commands (easy to do by giving them preference on PATH).
+⚠️ *Note*. When installing mpvc on BSD remember that BSD ships with different commands from the standard ones found in GNU/Linux. Since mpvc is targeted at GNU/Linux, mpvc expects its GNU command versions, instead of the BSD versions, like, ksh(1), sed(1), awk(1) etc. So, for now, in case of error, ensure that mpvc picks the GNU versions of the commands (easy to do by giving them preference on PATH).
 
 ### Mac support?
 
