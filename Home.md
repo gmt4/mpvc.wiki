@@ -27,7 +27,7 @@ Have a look at the screencasts to watch mpvc in action:
 
 * [https://gmt4.github.io/mpvc/casts/](https://gmt4.github.io/mpvc/casts/)
 
-## Frequently Asked Questions
+## FAQ
 
 Read the [[FAQ]] for any questions left after reading the above docs.
 Find or contribute answers to your favorite Frequently Asked Questions.
