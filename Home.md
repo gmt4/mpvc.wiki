@@ -29,10 +29,9 @@ Have a look at the screencasts to watch mpvc in action:
 
 ## FAQ
 
-Read the [[FAQ]] for any questions left after reading the above docs.
-Find or contribute answers to your favorite Frequently Asked Questions.
+Check the [[FAQ]] for any questions left after reading the above docs.
 
-## Related
+## Related tools
 
 * [fzf](https://github.com/junegunn/fzf)
 * [yark](https://github.com/Owez/yark)
