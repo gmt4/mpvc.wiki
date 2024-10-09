@@ -19,7 +19,7 @@ For functionality specific of this [fork](https://github.com/gmt4/mpvc) your bes
 
 The logbook (blog) is a companion of mpvc/tui that covers mpvc usage:
 
-* [https://gmt4.github.io/mpvc/](https://gmt4.github.io/mpvc/logbook.html)
+* [https://gmt4.github.io/mpvc/logbook.html](https://gmt4.github.io/mpvc/logbook.html)
 
 ## Screencasts
 
