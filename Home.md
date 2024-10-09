@@ -17,7 +17,7 @@ For functionality specific of this [fork](https://github.com/gmt4/mpvc) your bes
 
 ## Logbook
 
-The logbook (blog) is a companion of mpvc/tui that covers mpvc usage:
+The logbook (blog) is a companion of mpvc that covers mpvc usage & evolution:
 
 * [https://gmt4.github.io/mpvc/logbook.html](https://gmt4.github.io/mpvc/logbook.html)
 
