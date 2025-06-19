@@ -36,6 +36,8 @@ Check the FAQ for any questions left after reading the above docs.
 ## Related tools
 
 * [fzf](https://github.com/junegunn/fzf)
+* [cava](https://github.com/karlstav/cava)
+* [rmpvc](https://github.com/mierak/rmpc)
 * [yark](https://github.com/Owez/yark)
 * [mpv-sockets](https://github.com/seanbreckenridge/mpv-sockets)
 * [ytfzf](https://github.com/pystardust/ytfzf)
