@@ -45,7 +45,7 @@ Check the FAQ for any questions left after reading the above docs.
 * [ytfzf](https://github.com/pystardust/ytfzf)
 * [rmpvc](https://github.com/mierak/rmpc)
 * [ytmdl](https://github.com/deepjyoti30/ytmdl)
-* [ytmp](https://github.com/uncleremus/ytmp)
+* [ytmp](https://github.com/unclereeemus/ytmp)
 * [mpv-sockets](https://github.com/seanbreckenridge/mpv-sockets)
 
 
