@@ -33,15 +33,19 @@ Check the FAQ for any questions left after reading the above docs.
 
 * [https://github.com/gmt4/mpvc/wiki/FAQ](https://github.com/gmt4/mpvc/wiki/FAQ)
 
-## Related tools
+## Companion tools
 
 * [fzf](https://github.com/junegunn/fzf)
 * [cava](https://github.com/karlstav/cava)
-* [rmpvc](https://github.com/mierak/rmpc)
 * [yark](https://github.com/Owez/yark)
-* [mpv-sockets](https://github.com/seanbreckenridge/mpv-sockets)
+* [copyparty](https://github.com/9001/copyparty)
+
+### Related tools
+
 * [ytfzf](https://github.com/pystardust/ytfzf)
+* [rmpvc](https://github.com/mierak/rmpc)
 * [ytmdl](https://github.com/deepjyoti30/ytmdl)
-* [ytmp](https://github.com/ifeelalright1970/ytmp)
+* [ytmp](https://github.com/uncleremus/ytmp)
+* [mpv-sockets](https://github.com/seanbreckenridge/mpv-sockets)
 
 
