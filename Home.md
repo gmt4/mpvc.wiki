@@ -15,24 +15,6 @@ For the mpv(1) command read the mpv reference manual at:
 
 For functionality specific of this [fork](https://github.com/gmt4/mpvc) your best aim are the [logbook](#logbook) & [screencasts](#screencasts).
 
-## Logbook
-
-The logbook (blog) is a companion of mpvc that covers mpvc usage & evolution:
-
-* [https://gmt4.github.io/mpvc/logbook.html](https://gmt4.github.io/mpvc/logbook.html)
-
-## Screencasts
-
-Have a look at the screencasts to watch mpvc in action.
-
-* [https://gmt4.github.io/mpvc/casts/](https://gmt4.github.io/mpvc/casts/)
-
-## FAQ
-
-Check the FAQ for any questions left after reading the above docs.
-
-* [https://github.com/gmt4/mpvc/wiki/FAQ](https://github.com/gmt4/mpvc/wiki/FAQ)
-
 ## Companion tools
 
 * [fzf](https://github.com/junegunn/fzf)
