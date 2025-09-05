@@ -3,17 +3,7 @@
 
 Welcome to the mpvc Wiki!
 
-## Manual Pages
-
-The mpc man page covers most of the functionality that mpc & mpvc have in common.
-
-* [mpc(1): https://linux.die.net/man/1/mpc](https://linux.die.net/man/1/mpc)
-
-For the mpv(1) command read the mpv reference manual at: 
-
-* [https://mpv.io/manual/stable/](https://mpv.io/manual/stable/)
-
-For functionality specific of this [fork](https://github.com/gmt4/mpvc) your best aim are the [logbook](#logbook) & [screencasts](#screencasts).
+Check the README.md at [github.com/gmt4/mpvc](https://github.com/gmt4/mpvc)
 
 ## Companion tools
 
@@ -29,5 +19,3 @@ For functionality specific of this [fork](https://github.com/gmt4/mpvc) your bes
 * [ytmdl](https://github.com/deepjyoti30/ytmdl)
 * [ytmp](https://github.com/unclereeemus/ytmp)
 * [mpv-sockets](https://github.com/seanbreckenridge/mpv-sockets)
-
-
