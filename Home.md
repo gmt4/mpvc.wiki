@@ -5,6 +5,10 @@ Welcome to the mpvc Wiki!
 
 Check the README.md at [github.com/gmt4/mpvc](https://github.com/gmt4/mpvc)
 
+## FAQ
+
+Check the docs/FAQ.md at [github.com/gmt4/mpvc](https://github.com/gmt4/mpvc/tree/master/docs/FAQ.md)
+
 ## Companion tools
 
 * [fzf](https://github.com/junegunn/fzf)
